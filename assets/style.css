@@ -193,6 +193,10 @@ a:hover {
   margin-top: 12px;
 }
 
+.card p {
+  margin: 0;
+}
+
 .post-card {
   display: block;
   background: var(--surface);
@@ -243,6 +247,10 @@ a:hover {
 
 .article {
   padding: 40px 0 24px;
+}
+
+.article + .article {
+  padding-top: 0;
 }
 
 .article__title {
