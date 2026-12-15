@@ -107,7 +107,7 @@ a:hover {
   justify-content: space-between;
   gap: 12px;
   min-height: 52px;
-  max-width: var(--wide);
+  max-width: var(--narrow);
   margin: 0 auto;
   padding: 0 20px;
 }
