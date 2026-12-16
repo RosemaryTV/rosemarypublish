@@ -106,7 +106,7 @@ a:hover {
   align-items: center;
   justify-content: space-between;
   gap: 12px;
-  min-height: 52px;
+  min-height: 64px;
   max-width: var(--narrow);
   margin: 0 auto;
   padding: 0 20px;
@@ -134,7 +134,7 @@ a:hover {
 
 .site-header__logo {
   display: block;
-  height: 42px;
+  height: 38px;
   width: auto;
 }
 
@@ -531,7 +531,7 @@ a:hover {
   }
 
   .site-header__logo {
-    height: 34px;
+    height: 32px;
   }
 
   .hero__mark {
