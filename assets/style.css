@@ -112,6 +112,25 @@ a:hover {
   padding: 0 20px;
 }
 
+.site-header__brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  min-height: 44px;
+  color: var(--text);
+}
+
+.site-header__brand:hover {
+  text-decoration: none;
+  opacity: 0.75;
+}
+
+.site-header__logo {
+  display: block;
+  height: 24px;
+  width: auto;
+}
+
 .site-header__name {
   font-size: 15px;
   font-weight: 600;
@@ -122,6 +141,22 @@ a:hover {
 .site-header__name:hover {
   text-decoration: none;
   opacity: 0.7;
+}
+
+/* 로고 */
+
+.hero__logo {
+  display: block;
+  width: min(330px, 84%);
+  height: auto;
+  margin: 0 0 26px;
+}
+
+.article__logo {
+  display: block;
+  width: min(268px, 68%);
+  height: auto;
+  margin: 0 0 30px;
 }
 
 .site-header__link {
