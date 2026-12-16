@@ -125,9 +125,16 @@ a:hover {
   opacity: 0.75;
 }
 
+.site-header__logo-plate {
+  display: block;
+  padding: 5px 8px;
+  border-radius: 10px;
+  background: #101010;
+}
+
 .site-header__logo {
   display: block;
-  height: 24px;
+  height: 42px;
   width: auto;
 }
 
@@ -147,16 +154,32 @@ a:hover {
 
 .hero__logo {
   display: block;
-  width: min(330px, 84%);
+  width: 100%;
   height: auto;
-  margin: 0 0 26px;
+}
+
+.hero__mark,
+.article__mark {
+  display: block;
+  background: #101010;
+  border-radius: 18px;
+  padding: 22px 24px 26px;
+  margin: 0 0 28px;
+}
+
+.hero__mark {
+  width: min(420px, 100%);
+}
+
+.article__mark {
+  width: min(340px, 100%);
+  margin-bottom: 32px;
 }
 
 .article__logo {
   display: block;
-  width: min(268px, 68%);
+  width: 100%;
   height: auto;
-  margin: 0 0 30px;
 }
 
 .site-header__link {
