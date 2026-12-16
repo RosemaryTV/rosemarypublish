@@ -109,6 +109,7 @@ a:hover {
 
 .site-header {
   position: sticky;
+  transition: opacity 0.25s ease, transform 0.25s ease;
   top: 0;
   z-index: 10;
   background: var(--bg);
@@ -116,6 +117,12 @@ a:hover {
   backdrop-filter: saturate(180%) blur(20px);
   -webkit-backdrop-filter: saturate(180%) blur(20px);
   border-bottom: 1px solid var(--line);
+}
+
+.site-header--hidden {
+  opacity: 0;
+  transform: translateY(-100%);
+  pointer-events: none;
 }
 
 .site-header__inner {

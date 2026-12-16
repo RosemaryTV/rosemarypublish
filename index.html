@@ -197,5 +197,18 @@
   </div>
 </footer>
 
+<script>
+  // 첫 화면(히어로)에서는 머리글의 작은 로고가 큰 로고와 겹쳐 보여, 스크롤을 내릴 때만 머리글을 보여 줍니다.
+  (function () {
+    var header = document.querySelector('.site-header');
+    if (!header) return;
+    function update() {
+      header.classList.toggle('site-header--hidden', window.scrollY < 120);
+    }
+    window.addEventListener('scroll', update, { passive: true });
+    update();
+  })();
+</script>
+
 </body>
 </html>
