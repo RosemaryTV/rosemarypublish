@@ -13,6 +13,10 @@ index.html                                 첫 화면(최신 글 목록 + 소개
 posts/2026-12-16-redemptive-history-series.html   첫 글
 posts/_template.html                       새 글을 쓸 때 복사해서 쓰는 틀
 assets/style.css                           공통 디자인(색·글꼴·카드·단추)
+assets/logo-lockup-line.png                로즈메리 출판사 한 줄 락업(투명, 정본)
+assets/logo-lockup-line-black.png          같은 락업의 검정 바탕 판
+assets/og-image.png                        공유 미리보기 그림(1200×630)
+assets/favicon-32/180/512.png              파비콘·애플 터치 아이콘(엠블럼만)
 ```
 
 ## 새 글 올리는 방법
