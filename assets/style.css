@@ -526,10 +526,6 @@ a:hover {
 }
 
 @media (max-width: 600px) {
-  .site-header__name {
-    display: none;
-  }
-
   .site-header__logo {
     height: 32px;
   }
