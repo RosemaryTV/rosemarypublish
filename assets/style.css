@@ -82,6 +82,18 @@ a:hover {
   text-decoration: underline;
 }
 
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  padding: 0;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+  border: 0;
+}
+
 .wrap {
   width: 100%;
   max-width: var(--wide);
@@ -167,8 +179,8 @@ a:hover {
 }
 
 .hero__mark {
-  width: min(470px, 100%);
-  margin-bottom: 44px;
+  width: min(560px, 100%);
+  margin: 0 auto;
 }
 
 .article__mark {
@@ -193,7 +205,8 @@ a:hover {
 /* 표지 */
 
 .hero {
-  padding: 56px 0 52px;
+  padding: 64px 0 64px;
+  text-align: center;
 }
 
 .hero__eyebrow {
@@ -556,7 +569,7 @@ a:hover {
   }
 
   .hero {
-    padding: 152px 0 104px;
+    padding: 132px 0 128px;
   }
 
   .card,
