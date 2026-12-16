@@ -1,0 +1,195 @@
+/* 日本語セクション（/ja/）用の追加スタイル。
+   既存の韓国語ページからは読み込まないため、韓国語ページの見た目は変わりません。 */
+
+html[lang="ja"] body {
+  font-family: -apple-system, BlinkMacSystemFont, "Hiragino Sans", "Hiragino Kaku Gothic ProN",
+    "Yu Gothic", "YuGothic", "Meiryo", "Noto Sans JP", "Apple SD Gothic Neo", sans-serif;
+  letter-spacing: 0.01em;
+  word-break: normal;
+  overflow-wrap: break-word;
+  line-height: 1.9;
+}
+
+html[lang="ja"] .article {
+  max-width: 760px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+html[lang="ja"] .article__title {
+  font-size: clamp(1.5rem, 6vw, 2.1rem);
+  line-height: 1.5;
+  letter-spacing: 0.01em;
+}
+
+html[lang="ja"] .article__meta {
+  letter-spacing: 0.02em;
+}
+
+html[lang="ja"] .article p {
+  margin-top: 1.35em;
+  line-height: 1.95;
+}
+
+html[lang="ja"] .article h2 {
+  letter-spacing: 0.01em;
+}
+
+html[lang="ja"] .note {
+  line-height: 1.8;
+}
+
+/* 記事冒頭の PR／AI 開示 */
+.ja-disclosure {
+  margin: 22px 0 0;
+  padding: 14px 16px;
+  background: var(--accent-soft);
+  border: 1px solid rgba(201, 168, 76, 0.5);
+  border-radius: 12px;
+  font-size: 14px;
+  line-height: 1.75;
+  color: var(--text);
+}
+
+.ja-disclosure__label {
+  display: block;
+  margin-bottom: 4px;
+  font-size: 12.5px;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  color: var(--accent-text);
+}
+
+.ja-disclosure p {
+  margin: 0 !important;
+  font-size: 14px;
+  line-height: 1.75;
+}
+
+/* 紹介商品 */
+.ja-products {
+  list-style: none;
+  margin: 20px 0 0;
+  padding: 0;
+  display: grid;
+  gap: 14px;
+}
+
+.ja-product {
+  background: var(--surface);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-card);
+  padding: 20px;
+}
+
+.ja-product__name {
+  margin: 0 !important;
+  font-size: 1.0625rem;
+  font-weight: 700;
+  line-height: 1.6;
+  letter-spacing: 0.01em;
+}
+
+.ja-product__note {
+  margin: 8px 0 0 !important;
+  font-size: 13px;
+  line-height: 1.7;
+  color: var(--text-2);
+}
+
+.ja-product__link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  margin-top: 14px;
+  padding: 0 20px;
+  border-radius: var(--radius-pill);
+  background: var(--accent);
+  color: #17140c;
+  font-size: 14px;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+}
+
+.ja-product__link:hover {
+  text-decoration: none;
+  background: #d9b862;
+}
+
+/* 前後の記事への移動 */
+.ja-pager {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px 16px;
+  margin: 40px 0 0;
+  padding-top: 22px;
+  border-top: 1px solid var(--line);
+  font-size: 14px;
+}
+
+.ja-pager a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+}
+
+/* 一覧ページ */
+.ja-hero {
+  padding-bottom: 24px;
+}
+
+.ja-hero__title {
+  margin: 22px 0 0;
+  font-size: clamp(1.5rem, 6vw, 2.2rem);
+  line-height: 1.45;
+  letter-spacing: 0.02em;
+  font-weight: 700;
+  color: var(--gold-text);
+}
+
+.ja-hero__lead {
+  margin: 14px auto 0;
+  max-width: 32em;
+  font-size: 15px;
+  line-height: 1.9;
+  color: var(--text-2);
+}
+
+.ja-list {
+  display: grid;
+  gap: 12px;
+}
+
+html[lang="ja"] .post-card__title {
+  letter-spacing: 0.01em;
+  line-height: 1.55;
+}
+
+html[lang="ja"] .post-card__excerpt {
+  letter-spacing: 0.01em;
+  line-height: 1.8;
+}
+
+.ja-amazon-note p {
+  margin: 0;
+  font-size: 14px;
+  line-height: 1.8;
+  color: var(--text-2);
+}
+
+@media (max-width: 600px) {
+  .ja-disclosure {
+    padding: 13px 14px;
+  }
+
+  .ja-product {
+    padding: 18px 16px;
+  }
+
+  .ja-product__link {
+    width: 100%;
+  }
+}

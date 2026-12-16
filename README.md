@@ -17,7 +17,23 @@ assets/logo-lockup-line.png                로즈메리 출판사 한 줄 락업
 assets/logo-lockup-line-black.png          같은 락업의 검정 바탕 판
 assets/og-image.png                        공유 미리보기 그림(1200×630)
 assets/favicon-32/180/512.png              파비콘·애플 터치 아이콘(엠블럼만)
+ja/index.html                              일본어 글 목록(2026-12-16 개설)
+ja/01-… ~ 10-….html                       일본어 글 10편
+assets/ja.css                              일본어 섹션 전용 추가 스타일(기존 한국어 페이지는 읽지 않음)
+sitemap.xml                                사이트맵(한국어 2장 + 일본어 11장)
+robots.txt                                 사이트맵 안내
 ```
+
+## 일본어 섹션 (/ja/)
+
+- 주소: https://rosemarytv.github.io/rosemarypublish/ja/
+- 글 10편 모두 2026-12-16 공개. 목록은 `ja/index.html`, 글은 `ja/` 아래에 바로 둡니다.
+- 첫 화면 머리글의 `日本語` 링크로 들어옵니다. 한국어 화면·글은 그대로 두었습니다.
+- 각 글 제목 아래에 PR·AI 고지가 있고, 글 끝에 Amazon 어소시에이트 고지가 있습니다.
+- 상품 링크는 아소시에이트 ID를 받기 전까지 `https://www.amazon.co.jp/dp/ASIN/` 일반 상품 링크입니다.
+  ID를 받으면 각 글의 `ja-product__link` 주소에 `?tag=…`를 붙입니다.
+- 새 일본어 글을 올릴 때는 `ja/` 안의 글 하나를 복사해 제목·본문·상품을 바꾸고
+  `ja/index.html` 목록과 `sitemap.xml`에 더합니다.
 
 ## 새 글 올리는 방법
 
