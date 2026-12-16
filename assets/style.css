@@ -711,6 +711,30 @@ a:hover {
   color: #e6dcc0;
 }
 
+/* 같은 카드에 붙는 두 번째 판매처(교보문고) — 작고 흐린 글씨, 손대지 않은 격자 안에서 */
+.covers__alt {
+  display: inline-block;
+  margin-top: 8px;
+  font-size: 12.5px;
+  line-height: 1.6;
+  color: #a9a190;
+  letter-spacing: -0.01em;
+  border-bottom: 1px solid rgba(201, 168, 76, 0.35);
+}
+
+.covers__alt:hover {
+  color: #d8b766;
+  text-decoration: none;
+  border-bottom-color: rgba(201, 168, 76, 0.8);
+}
+
+.bookband__hint {
+  margin: 44px 0 0;
+  font-size: 12.5px;
+  line-height: 1.6;
+  color: #8d8676;
+}
+
 .bookband__foot {
   display: flex;
   justify-content: flex-end;
