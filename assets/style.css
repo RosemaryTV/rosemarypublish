@@ -525,6 +525,25 @@ a:hover {
   color: var(--text-2);
 }
 
+@media (max-width: 600px) {
+  .site-header__name {
+    display: none;
+  }
+
+  .site-header__logo {
+    height: 34px;
+  }
+
+  .hero__mark {
+    padding: 18px 18px 22px;
+    border-radius: 16px;
+  }
+
+  .article__mark {
+    padding: 16px 16px 20px;
+  }
+}
+
 @media (min-width: 700px) {
   .wrap {
     padding: 0 32px;
