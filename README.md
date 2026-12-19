@@ -12,7 +12,9 @@
 index.html                                 첫 화면(최신 글 목록 + 소개)
 posts/2026-12-16-redemptive-history-series.html   첫 글
 posts/2026-12-17-household-goods-three.html   생활용품 세 가지 소개(2026-12-17)
+posts/2026-12-20-oxbridge-philosophy-class.html   『옥스브리지의 철학 수업』 도서 소개(2026-12-20)
 assets/goods/01~03-*.jpg                   생활용품 소개 글 사진(800×800)
+assets/books/oxbridge-philosophy-class.jpg  『옥스브리지의 철학 수업』 실제 표지(1000×1480)
 posts/_template.html                       새 글을 쓸 때 복사해서 쓰는 틀
 assets/style.css                           공통 디자인(색·글꼴·카드·단추)
 assets/logo-lockup-line.png                로즈메리 출판사 한 줄 락업(투명, 정본)
