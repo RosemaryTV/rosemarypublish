@@ -108,9 +108,7 @@ a:hover {
 /* 머리글 */
 
 .site-header {
-  position: sticky;
-  transition: opacity 0.25s ease, transform 0.25s ease;
-  top: 0;
+  position: static;
   z-index: 10;
   background: var(--bg);
   background: color-mix(in srgb, var(--bg) 82%, transparent);
@@ -843,34 +841,49 @@ a:hover {
    딥 네이비(#0A1324) + 샴페인 골드(#D4AF6A)
    ============================================================ */
 
-/* 머리글 — 로고 + 4개 메뉴 */
+/* 머리글 (2026-12-28 2차) — 큰 금색 로고(가운데) 아래에 2개 메뉴 버튼 */
 
 .site-header__inner {
   display: flex;
-  flex-wrap: wrap;
+  flex-direction: column;
   align-items: center;
-  justify-content: space-between;
-  gap: 4px 14px;
-  min-height: 76px;
-  padding: 8px 20px;
+  justify-content: center;
+  gap: 14px;
+  min-height: 0;
+  padding: 22px 20px 16px;
+}
+
+.site-header__brand {
+  display: block;
+  width: min(360px, 100%);
+  min-height: 0;
+}
+
+.site-header__logo {
+  display: block;
+  width: 100%;
+  height: auto;
 }
 
 .site-nav {
   display: flex;
   flex-wrap: wrap;
   align-items: center;
-  gap: 2px;
+  justify-content: center;
+  gap: 10px;
 }
 
 .site-nav__link {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  min-height: 40px;
-  padding: 0 12px;
-  border-radius: var(--radius-pill);
+  min-height: 44px;
+  padding: 0 18px;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: var(--surface);
   font-size: 14px;
-  font-weight: 500;
+  font-weight: 600;
   letter-spacing: -0.01em;
   color: var(--text-2);
   white-space: nowrap;
@@ -888,9 +901,10 @@ a:hover {
 }
 
 .site-nav__link--market {
-  margin-left: 4px;
+  margin-left: 0;
   color: var(--gold-text);
   border: 1px solid var(--line-strong);
+  background: var(--accent-soft);
   font-weight: 600;
 }
 
@@ -1101,12 +1115,11 @@ a:hover {
 }
 
 .hero--home {
-  padding: 52px 0 36px;
+  padding: 28px 0 28px;
 }
 
 .hero--home .hero__lead {
-  margin-left: auto;
-  margin-right: auto;
+  margin: 0 auto;
 }
 
 /* 꼬리말 — 4개 메뉴와 언어 */
@@ -1138,30 +1151,29 @@ a:hover {
 /* 좁은 화면 */
 
 @media (max-width: 760px) {
-  .site-header {
-    position: static;
-  }
-
   .site-header__inner {
-    padding: 10px 16px 12px;
+    padding: 14px 16px 12px;
     min-height: 0;
+    gap: 12px;
   }
 
   .site-nav {
     width: 100%;
     display: grid;
     grid-template-columns: 1fr 1fr;
-    gap: 6px;
+    gap: 8px;
   }
 
   .site-nav__link {
     min-height: 44px;
-    padding: 0 8px;
+    padding: 4px 4px;
     border: 1px solid var(--line);
     border-radius: 12px;
     background: var(--surface);
-    font-size: 13.5px;
+    font-size: 13px;
     font-weight: 600;
+    line-height: 1.25;
+    text-align: center;
   }
 
   .site-nav__link--market {
@@ -1173,7 +1185,7 @@ a:hover {
 
 @media (min-width: 700px) {
   .site-header__inner {
-    padding: 10px 32px;
+    padding: 22px 32px 16px;
   }
 
   .menu-grid {
@@ -1242,7 +1254,7 @@ a:hover {
 /* 준비 중 페이지 (2026-12-28 — 숨긴 소개 페이지) */
 
 .holding {
-  padding: 76px 0 44px;
+  padding: 36px 0 44px;
   text-align: center;
 }
 
